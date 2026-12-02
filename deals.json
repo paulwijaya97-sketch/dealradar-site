@@ -1,6 +1,6 @@
 {
  "snapshot_date": "2026-12-02",
- "generated_at_wib": "2026-12-02 06:18",
+ "generated_at_wib": "2026-12-02 18:16",
  "notes": "Reference prices in USD from cached quotes, not live searches. Flights one-way; hotels per night, 2-night stay from Friday. A price here does not mean it can be booked.",
  "health": {
   "hotels": 145,
@@ -802,9 +802,24 @@
   ]
  },
  "lowest_rate_down": {
-  "status": "menunggu_cek_ulang",
+  "status": "ada",
   "morning_candidates": 1,
-  "rows": []
+  "rows": [
+   {
+    "hotel": "Nobu Hotel Manila",
+    "city": "Manila",
+    "stars": "5",
+    "stay_friday": "2026-12-25",
+    "price_usd_per_night": 148.0,
+    "median_30d_usd": 201.0,
+    "data_points": 15,
+    "pct_below_median": 26.4,
+    "lowest_rate_ota": "Booking.com",
+    "observed": "2026-12-02",
+    "rechecked_at_wib": "18:16",
+    "country": "Philippines"
+   }
+  ]
  },
  "cached_fares_down": {
   "status": "ada",
@@ -1232,12 +1247,22 @@
   "afternoon_recheck": {
    "since": "2026-10-15",
    "counts": {
-    "COCOK": 33,
+    "COCOK": 34,
     "GESER": 12,
     "HILANG": 1,
     "MELESET": 7
    },
    "rows": [
+    {
+     "checked": "2026-12-02 18:16",
+     "hotel": "Nobu Hotel Manila",
+     "stay": "2026-12-25",
+     "morning_usd": 148.0,
+     "recheck_usd": 148.0,
+     "diff_pct": 0.0,
+     "ota": "Booking.com",
+     "verdict": "COCOK"
+    },
     {
      "checked": "2026-11-14 18:41",
      "hotel": "InterContinental Sydney",
