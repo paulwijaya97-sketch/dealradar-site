@@ -1,6 +1,6 @@
 {
  "snapshot_date": "2026-12-06",
- "generated_at_wib": "2026-12-06 10:49",
+ "generated_at_wib": "2026-12-06 20:52",
  "notes": "Reference prices in USD from cached quotes, not live searches. Flights one-way; hotels per night, 2-night stay from Friday. A price here does not mean it can be booked.",
  "health": {
   "hotels": 145,
@@ -670,9 +670,52 @@
   ]
  },
  "lowest_rate_down": {
-  "status": "menunggu_cek_ulang",
+  "status": "ada",
   "morning_candidates": 4,
-  "rows": []
+  "rows": [
+   {
+    "hotel": "The Peninsula Hong Kong",
+    "city": "Hong Kong",
+    "stars": "5",
+    "stay_friday": "2026-12-18",
+    "price_usd_per_night": 674.0,
+    "median_30d_usd": 934.0,
+    "data_points": 20,
+    "pct_below_median": 27.8,
+    "lowest_rate_ota": "Trip.com",
+    "observed": "2026-12-06",
+    "rechecked_at_wib": "20:51",
+    "country": "Hong Kong"
+   },
+   {
+    "hotel": "Nobu Hotel Manila",
+    "city": "Manila",
+    "stars": "5",
+    "stay_friday": "2026-12-25",
+    "price_usd_per_night": 147.0,
+    "median_30d_usd": 196.0,
+    "data_points": 19,
+    "pct_below_median": 25.0,
+    "lowest_rate_ota": "Booking.com",
+    "observed": "2026-12-06",
+    "rechecked_at_wib": "20:51",
+    "country": "Philippines"
+   },
+   {
+    "hotel": "Novotel Phuket Kamala Beach",
+    "city": "Phuket",
+    "stars": "4",
+    "stay_friday": "2026-12-25",
+    "price_usd_per_night": 319.0,
+    "median_30d_usd": 425.0,
+    "data_points": 15,
+    "pct_below_median": 24.9,
+    "lowest_rate_ota": "Novotel",
+    "observed": "2026-12-06",
+    "rechecked_at_wib": "20:51",
+    "country": "Thailand"
+   }
+  ]
  },
  "cached_fares_down": {
   "status": "ada",
@@ -1101,12 +1144,52 @@
   "afternoon_recheck": {
    "since": "2026-10-15",
    "counts": {
-    "COCOK": 42,
-    "GESER": 13,
+    "COCOK": 45,
+    "GESER": 14,
     "HILANG": 1,
     "MELESET": 8
    },
    "rows": [
+    {
+     "checked": "2026-12-06 20:51",
+     "hotel": "Novotel Phuket Kamala Beach",
+     "stay": "2026-12-25",
+     "morning_usd": 319.0,
+     "recheck_usd": 319.0,
+     "diff_pct": 0.0,
+     "ota": "Novotel",
+     "verdict": "COCOK"
+    },
+    {
+     "checked": "2026-12-06 20:51",
+     "hotel": "Nobu Hotel Manila",
+     "stay": "2026-12-25",
+     "morning_usd": 147.0,
+     "recheck_usd": 147.0,
+     "diff_pct": 0.0,
+     "ota": "Booking.com",
+     "verdict": "COCOK"
+    },
+    {
+     "checked": "2026-12-06 20:51",
+     "hotel": "Grand Hyatt Seoul",
+     "stay": "2027-01-01",
+     "morning_usd": 428.0,
+     "recheck_usd": 460.0,
+     "diff_pct": 7.5,
+     "ota": "Booking.com",
+     "verdict": "GESER"
+    },
+    {
+     "checked": "2026-12-06 20:51",
+     "hotel": "The Peninsula Hong Kong",
+     "stay": "2026-12-18",
+     "morning_usd": 674.0,
+     "recheck_usd": 674.0,
+     "diff_pct": 0.0,
+     "ota": "Trip.com",
+     "verdict": "COCOK"
+    },
     {
      "checked": "2026-12-05 20:39",
      "hotel": "Andaz Seoul Gangnam",
