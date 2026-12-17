@@ -1,6 +1,6 @@
 {
  "snapshot_date": "2026-12-17",
- "generated_at_wib": "2026-12-17 10:09",
+ "generated_at_wib": "2026-12-17 18:11",
  "notes": "Reference prices in USD from cached quotes, not live searches. Flights one-way; hotels per night, 2-night stay from Friday. A price here does not mean it can be booked.",
  "health": {
   "hotels": 145,
@@ -346,9 +346,38 @@
   ]
  },
  "lowest_rate_down": {
-  "status": "menunggu_cek_ulang",
+  "status": "ada",
   "morning_candidates": 2,
-  "rows": []
+  "rows": [
+   {
+    "hotel": "W Sydney",
+    "city": "Sydney",
+    "stars": "5",
+    "stay_friday": "2027-01-15",
+    "price_usd_per_night": 226.0,
+    "median_30d_usd": 368.0,
+    "data_points": 17,
+    "pct_below_median": 38.6,
+    "lowest_rate_ota": "WHotels.com",
+    "observed": "2026-12-17",
+    "rechecked_at_wib": "18:11",
+    "country": "Australia"
+   },
+   {
+    "hotel": "Capella Singapore",
+    "city": "Singapore",
+    "stars": "5",
+    "stay_friday": "2026-12-25",
+    "price_usd_per_night": 1179.0,
+    "median_30d_usd": 1638.0,
+    "data_points": 21,
+    "pct_below_median": 28.0,
+    "lowest_rate_ota": "Agoda.com",
+    "observed": "2026-12-17",
+    "rechecked_at_wib": "18:11",
+    "country": "Singapore"
+   }
+  ]
  },
  "cached_fares_down": {
   "status": "ada",
@@ -803,12 +832,32 @@
   "afternoon_recheck": {
    "since": "2026-10-15",
    "counts": {
-    "COCOK": 46,
+    "COCOK": 48,
     "GESER": 14,
     "HILANG": 1,
     "MELESET": 8
    },
    "rows": [
+    {
+     "checked": "2026-12-17 18:11",
+     "hotel": "Capella Singapore",
+     "stay": "2026-12-25",
+     "morning_usd": 1179.0,
+     "recheck_usd": 1179.0,
+     "diff_pct": 0.0,
+     "ota": "Agoda.com",
+     "verdict": "COCOK"
+    },
+    {
+     "checked": "2026-12-17 18:11",
+     "hotel": "W Sydney",
+     "stay": "2027-01-15",
+     "morning_usd": 226.0,
+     "recheck_usd": 226.0,
+     "diff_pct": 0.0,
+     "ota": "WHotels.com",
+     "verdict": "COCOK"
+    },
     {
      "checked": "2026-12-16 13:05",
      "hotel": "Conrad Tokyo",
