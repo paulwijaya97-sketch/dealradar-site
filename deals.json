@@ -1,6 +1,6 @@
 {
  "snapshot_date": "2026-12-22",
- "generated_at_wib": "2026-12-22 10:33",
+ "generated_at_wib": "2026-12-22 18:59",
  "notes": "Reference prices in USD from cached quotes, not live searches. Flights one-way; hotels per night, 2-night stay from Friday. A price here does not mean it can be booked.",
  "health": {
   "hotels": 145,
@@ -334,9 +334,38 @@
   ]
  },
  "lowest_rate_down": {
-  "status": "menunggu_cek_ulang",
+  "status": "ada",
   "morning_candidates": 7,
-  "rows": []
+  "rows": [
+   {
+    "hotel": "W Sydney",
+    "city": "Sydney",
+    "stars": "5",
+    "stay_friday": "2027-01-15",
+    "price_usd_per_night": 205.0,
+    "median_30d_usd": 346.0,
+    "data_points": 22,
+    "pct_below_median": 40.8,
+    "lowest_rate_ota": "Algotels",
+    "observed": "2026-12-22",
+    "rechecked_at_wib": "18:59",
+    "country": "Australia"
+   },
+   {
+    "hotel": "Hyatt Regency Manila City of Dreams",
+    "city": "Manila",
+    "stars": "5",
+    "stay_friday": "2027-01-01",
+    "price_usd_per_night": 137.0,
+    "median_30d_usd": 198.0,
+    "data_points": 25,
+    "pct_below_median": 30.8,
+    "lowest_rate_ota": "Prestigia.com",
+    "observed": "2026-12-22",
+    "rechecked_at_wib": "18:59",
+    "country": "Philippines"
+   }
+  ]
  },
  "cached_fares_down": {
   "status": "ada",
@@ -808,12 +837,82 @@
   "afternoon_recheck": {
    "since": "2026-10-15",
    "counts": {
-    "COCOK": 63,
-    "GESER": 21,
+    "COCOK": 65,
+    "GESER": 25,
     "HILANG": 1,
-    "MELESET": 10
+    "MELESET": 11
    },
    "rows": [
+    {
+     "checked": "2026-12-22 18:59",
+     "hotel": "Pullman Phuket Panwa Beach Resort",
+     "stay": "2027-01-15",
+     "morning_usd": 213.0,
+     "recheck_usd": 221.0,
+     "diff_pct": 3.8,
+     "ota": "StayForLong",
+     "verdict": "GESER"
+    },
+    {
+     "checked": "2026-12-22 18:59",
+     "hotel": "InterContinental Osaka",
+     "stay": "2027-01-01",
+     "morning_usd": 560.0,
+     "recheck_usd": 491.0,
+     "diff_pct": -12.3,
+     "ota": "Prestigia.com",
+     "verdict": "GESER"
+    },
+    {
+     "checked": "2026-12-22 18:59",
+     "hotel": "Hyatt Regency Manila City of Dreams",
+     "stay": "2027-01-01",
+     "morning_usd": 139.0,
+     "recheck_usd": 137.0,
+     "diff_pct": -1.4,
+     "ota": "Prestigia.com",
+     "verdict": "COCOK"
+    },
+    {
+     "checked": "2026-12-22 18:59",
+     "hotel": "The Ritz-Carlton Kuala Lumpur",
+     "stay": "2027-01-01",
+     "morning_usd": 257.0,
+     "recheck_usd": 271.0,
+     "diff_pct": 5.4,
+     "ota": "Algotels",
+     "verdict": "GESER"
+    },
+    {
+     "checked": "2026-12-22 18:59",
+     "hotel": "Conrad Tokyo",
+     "stay": "2027-01-08",
+     "morning_usd": 514.0,
+     "recheck_usd": 572.0,
+     "diff_pct": 11.3,
+     "ota": "Prestigia.com",
+     "verdict": "GESER"
+    },
+    {
+     "checked": "2026-12-22 18:59",
+     "hotel": "Signiel Seoul",
+     "stay": "2027-01-01",
+     "morning_usd": 522.0,
+     "recheck_usd": 645.0,
+     "diff_pct": 23.6,
+     "ota": "ZenHotels.com",
+     "verdict": "MELESET"
+    },
+    {
+     "checked": "2026-12-22 18:59",
+     "hotel": "W Sydney",
+     "stay": "2027-01-15",
+     "morning_usd": 204.0,
+     "recheck_usd": 205.0,
+     "diff_pct": 0.5,
+     "ota": "Algotels",
+     "verdict": "COCOK"
+    },
     {
      "checked": "2026-12-21 19:14",
      "hotel": "The Standard Bangkok Mahanakhon",
