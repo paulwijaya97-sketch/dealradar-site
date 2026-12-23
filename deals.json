@@ -1,6 +1,6 @@
 {
  "snapshot_date": "2026-12-23",
- "generated_at_wib": "2026-12-23 10:11",
+ "generated_at_wib": "2026-12-23 18:45",
  "notes": "Reference prices in USD from cached quotes, not live searches. Flights one-way; hotels per night, 2-night stay from Friday. A price here does not mean it can be booked.",
  "health": {
   "hotels": 145,
@@ -370,9 +370,38 @@
   ]
  },
  "lowest_rate_down": {
-  "status": "menunggu_cek_ulang",
+  "status": "ada",
   "morning_candidates": 4,
-  "rows": []
+  "rows": [
+   {
+    "hotel": "Conrad Tokyo",
+    "city": "Tokyo",
+    "stars": "5",
+    "stay_friday": "2027-01-08",
+    "price_usd_per_night": 527.0,
+    "median_30d_usd": 772.0,
+    "data_points": 26,
+    "pct_below_median": 31.7,
+    "lowest_rate_ota": "StayForLong",
+    "observed": "2026-12-23",
+    "rechecked_at_wib": "18:45",
+    "country": "Japan"
+   },
+   {
+    "hotel": "Regent Taipei",
+    "city": "Taipei",
+    "stars": "5",
+    "stay_friday": "2027-01-01",
+    "price_usd_per_night": 321.0,
+    "median_30d_usd": 473.0,
+    "data_points": 23,
+    "pct_below_median": 32.1,
+    "lowest_rate_ota": "Trip.com",
+    "observed": "2026-12-23",
+    "rechecked_at_wib": "18:45",
+    "country": "Taiwan"
+   }
+  ]
  },
  "cached_fares_down": {
   "status": "ada",
@@ -844,12 +873,52 @@
   "afternoon_recheck": {
    "since": "2026-10-15",
    "counts": {
-    "COCOK": 65,
+    "COCOK": 67,
     "GESER": 25,
     "HILANG": 1,
-    "MELESET": 11
+    "MELESET": 13
    },
    "rows": [
+    {
+     "checked": "2026-12-23 18:45",
+     "hotel": "Regent Taipei",
+     "stay": "2027-01-01",
+     "morning_usd": 321.0,
+     "recheck_usd": 321.0,
+     "diff_pct": 0.0,
+     "ota": "Trip.com",
+     "verdict": "COCOK"
+    },
+    {
+     "checked": "2026-12-23 18:45",
+     "hotel": "Conrad Tokyo",
+     "stay": "2027-01-08",
+     "morning_usd": 515.0,
+     "recheck_usd": 527.0,
+     "diff_pct": 2.3,
+     "ota": "StayForLong",
+     "verdict": "COCOK"
+    },
+    {
+     "checked": "2026-12-23 18:45",
+     "hotel": "Grand Hyatt Seoul",
+     "stay": "2027-01-01",
+     "morning_usd": 254.0,
+     "recheck_usd": 331.0,
+     "diff_pct": 30.3,
+     "ota": "StayForLong",
+     "verdict": "MELESET"
+    },
+    {
+     "checked": "2026-12-23 18:45",
+     "hotel": "W Sydney",
+     "stay": "2027-01-15",
+     "morning_usd": 195.0,
+     "recheck_usd": 229.0,
+     "diff_pct": 17.4,
+     "ota": "TiCATi.com",
+     "verdict": "MELESET"
+    },
     {
      "checked": "2026-12-22 18:59",
      "hotel": "Pullman Phuket Panwa Beach Resort",
