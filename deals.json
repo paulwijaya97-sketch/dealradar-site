@@ -1,6 +1,6 @@
 {
  "snapshot_date": "2026-12-25",
- "generated_at_wib": "2026-12-25 09:47",
+ "generated_at_wib": "2026-12-25 18:44",
  "notes": "Reference prices in USD from cached quotes, not live searches. Flights one-way; hotels per night, 2-night stay from Friday. A price here does not mean it can be booked.",
  "health": {
   "hotels": 145,
@@ -418,7 +418,7 @@
   ]
  },
  "lowest_rate_down": {
-  "status": "menunggu_cek_ulang",
+  "status": "terbit_kosong",
   "morning_candidates": 1,
   "rows": []
  },
@@ -893,11 +893,21 @@
    "since": "2026-10-15",
    "counts": {
     "COCOK": 69,
-    "GESER": 28,
+    "GESER": 29,
     "HILANG": 1,
     "MELESET": 13
    },
    "rows": [
+    {
+     "checked": "2026-12-25 18:44",
+     "hotel": "W Sydney",
+     "stay": "2027-01-15",
+     "morning_usd": 221.0,
+     "recheck_usd": 200.0,
+     "diff_pct": -9.5,
+     "ota": "StayForLong",
+     "verdict": "GESER"
+    },
     {
      "checked": "2026-12-24 18:52",
      "hotel": "Regent Taipei",
