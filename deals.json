@@ -1,6 +1,6 @@
 {
  "snapshot_date": "2026-12-26",
- "generated_at_wib": "2026-12-26 09:53",
+ "generated_at_wib": "2026-12-26 18:13",
  "notes": "Reference prices in USD from cached quotes, not live searches. Flights one-way; hotels per night, 2-night stay from Friday. A price here does not mean it can be booked.",
  "health": {
   "hotels": 145,
@@ -334,9 +334,38 @@
   ]
  },
  "lowest_rate_down": {
-  "status": "menunggu_cek_ulang",
+  "status": "ada",
   "morning_candidates": 3,
-  "rows": []
+  "rows": [
+   {
+    "hotel": "W Sydney",
+    "city": "Sydney",
+    "stars": "5",
+    "stay_friday": "2027-01-15",
+    "price_usd_per_night": 200.0,
+    "median_30d_usd": 324.5,
+    "data_points": 26,
+    "pct_below_median": 38.4,
+    "lowest_rate_ota": "StayForLong",
+    "observed": "2026-12-26",
+    "rechecked_at_wib": "18:13",
+    "country": "Australia"
+   },
+   {
+    "hotel": "InterContinental Sydney",
+    "city": "Sydney",
+    "stars": "5",
+    "stay_friday": "2027-01-15",
+    "price_usd_per_night": 184.0,
+    "median_30d_usd": 272.0,
+    "data_points": 26,
+    "pct_below_median": 32.4,
+    "lowest_rate_ota": "Priceline",
+    "observed": "2026-12-26",
+    "rechecked_at_wib": "18:13",
+    "country": "Australia"
+   }
+  ]
  },
  "cached_fares_down": {
   "status": "ada",
@@ -806,12 +835,42 @@
   "afternoon_recheck": {
    "since": "2026-10-15",
    "counts": {
-    "COCOK": 69,
+    "COCOK": 71,
     "GESER": 29,
     "HILANG": 1,
-    "MELESET": 13
+    "MELESET": 14
    },
    "rows": [
+    {
+     "checked": "2026-12-26 18:13",
+     "hotel": "InterContinental Sydney",
+     "stay": "2027-01-15",
+     "morning_usd": 186.0,
+     "recheck_usd": 184.0,
+     "diff_pct": -1.1,
+     "ota": "Priceline",
+     "verdict": "COCOK"
+    },
+    {
+     "checked": "2026-12-26 18:13",
+     "hotel": "Ayana Resort Bali",
+     "stay": "2027-01-15",
+     "morning_usd": 267.0,
+     "recheck_usd": 359.0,
+     "diff_pct": 34.5,
+     "ota": "Prestigia.com",
+     "verdict": "MELESET"
+    },
+    {
+     "checked": "2026-12-26 18:13",
+     "hotel": "W Sydney",
+     "stay": "2027-01-15",
+     "morning_usd": 200.0,
+     "recheck_usd": 200.0,
+     "diff_pct": 0.0,
+     "ota": "StayForLong",
+     "verdict": "COCOK"
+    },
     {
      "checked": "2026-12-25 18:44",
      "hotel": "W Sydney",
